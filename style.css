@@ -1,0 +1,14 @@
+span{
+    color: goldenrod;
+}
+.main{
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSREna6TolK2sXQxXixhHkytaPQ95r3g2shAxMCNqZ0wPaVKArEUk5jMRg&s=10);
+    background-repeat: no-repeat;
+    background-size:cover
+}
+h4,h1,p{
+    color: white;
+}
+.head p, h4{
+    color: black;
+}
